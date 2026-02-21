@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Boldonse&display=swap" rel="stylesheet">
+
+  <style>
+    body{
+      background-color: #0c2857; 
+      color: white;
+      font-weight: bold;
+      font-family: "Boldonse", system-ui;
+      letter-spacing: 1px;
+      margin: 0;
+      text-align: center;
+    }
+
+    ul {
+      list-style-type: none;
+      display: flex;
+    }
+
+    .about{
+      margin-left: auto;
+      margin-right: 30px;
+    }
+
+    .contact{
+      margin-right: 20px;
+    }
+
+    .dailydairy{
+      text-align: center;
+      font-size: 100px;
+      margin-top: 30px;
+      margin-bottom: 0;
+    }
+
+    .linedownthemain{
+      background-color: white;
+      margin-top: 40px;
+      height: 0.8px;
+      width: 90%;
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .secondmain{
+      text-align: center;
+      margin-top: 40px;
+    }
+
+    /* GRID 2 PE RAND */
+    .maindiv1,
+    .maindiv2,
+    .maindiv3,
+    .maindiv4,
+    .maindiv5,
+    .maindiv6 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+    }
+
+    /* CARD STYLE */
+    .item01,
+    .item02,
+    .item03,
+    .item04,
+    .item05,
+    .item06,
+    .item07,
+    .item08,
+    .item09,
+    .item10,
+    .item11,
+    .item12 {
+      border: 1px solid rgba(255,255,255,0.3);
+      padding: 80px 40px;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    img{
+      width: 300px;
+      margin-bottom: 30px;
+    }
+
+    .itemnumber{
+      margin: 10px 0;
+    }
+
+    .bellowtext1{
+      font-size: 14px;
+      margin: 5px 0;
+    }
+
+    .bellowtext2{
+      font-size: 12px;
+      opacity: 0.8;
+      margin: 5px 0;
+    }
+    .insta,
+    .ebay,
+    .facebook,
+    .email{
+      display: block;
+      color: white;
+      text-decoration: none;
+      transition: opacity 0.5s ease;
+
+    }
+    .finalfinalfinaltext{
+      display: flex;
+    }
+    .t2025{
+      margin-left: auto;
+      margin-right: 40px;
+    }
+    .finaltexthome{
+      margin-left: 40px;
+    }
+    a{
+      font-size: 50px;
+      letter-spacing: 5px;
+    }
+    a:hover{
+      opacity: 0.4;
+    }
+    .madeby{
+      margin-bottom: 80px;
+      margin-top: 80px;
+    }
+   .q{
+    font-size: 14px;
+   }
+   nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  background-color: #0c2857;
+  z-index: 1000;
+}
+@media (max-width: 992px) {
+
+  .dailydairy {
+    font-size: 70px;
+  }
+
+  img {
+    width: 250px;
+  }
+
+  .item01,
+  .item02,
+  .item03,
+  .item04,
+  .item05,
+  .item06,
+  .item07,
+  .item08,
+  .item09,
+  .item10,
+  .item11,
+  .item12 {
+    padding: 60px 20px;
+  }
+
+}
+@media (max-width: 600px) {
+  .maindiv1,
+  .maindiv2,
+  .maindiv3,
+  .maindiv4,
+  .maindiv5,
+  .maindiv6 {
+    grid-template-columns: 1fr;
+  }
+
+  .dailydairy {
+    font-size: 40px;
+  }
+
+  ul {
+    align-items: center;
+   } 
+ 
+
+  img {
+    width: 200px;
+  }
+
+}
+li{
+  cursor: pointer;
+}
+</style>
+</head>
+
+<body>
+
+  <nav>
+    <ul>
+      <li class="home"><span class="homesign">&#x2302</span> HOME</li>
+      <li class="about"> ABOUT </li> 
+      <li class="contact">CONTACT</li>    
+    </ul>
+  </nav>
+
+  <p class="dailydairy">DAILY DAIRY</p>
+  <div class="linedownthemain"></div>
+  <p class="secondmain">DIVE INTO MY COLLECTION — A MILK CAP A DAY, EVERY DAY.</p>
+
+  <div class="maindiv1">
+    <div class="item01">
+      <img src="J.F.Murray.png">
+      <p class="itemnumber">ITEM: 01</p>
+      <p class="bellowtext1">J.F. MURRAY RAW MILK, CIRCA 1940S</p>
+      <p class="bellowtext2">GOOD, SOME FADING AND MINOR EDGE WEAR</p>
+    </div>
+
+    <div class="item02">
+      <img src="DairyPasteurized.png">
+      <p class="itemnumber">ITEM: 02</p>
+      <p class="bellowtext1">BUSH'S PASTEURIZED MILK, CIRCA 1950S</p>
+      <p class="bellowtext2">VERY GOOD, SLIGHT DISCOLORATION, CLEAN SURFACE</p>
+    </div>
+  </div>
+
+  <div class="maindiv2">
+    <div class="item03">
+      <img src="RawJersey.png">
+      <p class="itemnumber">ITEM: 03</p>
+      <p class="bellowtext1">BELFRY FARM RAW JERSEY MILK, CIRCA 1930S</p>
+      <p class="bellowtext2">FAIR, NOTICEABLE WEAR, SOME STAINING</p>
+    </div>
+
+    <div class="item04">
+      <img src="Homogenized.png">
+      <p class="itemnumber">ITEM: 04</p>
+      <p class="bellowtext1">HOMOGENIZED MILK - PASTEURIZED, CIRCA 1960S</p>
+      <p class="bellowtext2">EXCELLENT, VIBRANT COLORS, MINIMAL WEAR</p>
+    </div>
+  </div>
+
+  <div class="maindiv3">
+    <div class="item05">
+      <img src="HalfHalf.png">
+      <p class="itemnumber">ITEM: 05</p>
+      <p class="bellowtext1">BUSH'S PASTEURIZED MILK, CIRCA 1950</p>
+      <p class="bellowtext2">GOOD, SOME FADING AND MINOR EDGE WEAR</p>
+    </div>
+
+    <div class="item06">
+      <img src="DrinkMoreMilk.png">
+      <p class="itemnumber">ITEM: 06</p>
+      <p class="bellowtext1">DRINK MORE MILK - FOR HEALTH AND PROSPERITY, CIRCA 1950S</p>
+      <p class="bellowtext2">GOOD, SOME FADING AND MINOR EDGE WEAR</p>
+    </div>
+  </div>
+
+  <div class="maindiv4">
+    <div class="item07">
+      <img src="VitaminD.png">
+      <p class="itemnumber">ITEM: 07</p>
+      <p class="bellowtext1">CLOVERLEAF DAIRY VITAMIN D MILK, CIRCA 1940S</p>
+      <p class="bellowtext2">VERY GOOD, CLEAN SURFACE, SLIGHT EDGE WEAR</p>
+    </div>
+
+    <div class="item08">
+      <img src="Raw.png">
+      <p class="itemnumber">ITEM: 08</p>
+      <p class="bellowtext1">CARSON DAIRY RAW MILK, CIRCA 1950S</p>
+      <p class="bellowtext2">FAIR, SIGNIFICANT SURFACE WEAR, SOME DISCOLORATION</p>
+    </div>
+  </div>
+
+  <div class="maindiv5">
+    <div class="item09">
+      <img src="heavyCream.png">
+      <p class="itemnumber">ITEM: 09</p>
+      <p class="bellowtext1">R.L. PERKINS HEAVY CREAM, CIRCA 1940S</p>
+      <p class="bellowtext2">GOOD, SOME FADING AND MINOR EDGE WEAR</p>
+    </div>
+
+    <div class="item10">
+      <img src="WhippingCream.png">
+      <p class="itemnumber">ITEM: 10</p>
+      <p class="bellowtext1">MAPLE VIEW WHIPPING CREAM, CIRCA 1945S</p>
+      <p class="bellowtext2">VERY GOOD, CLEAN SURFACE, SLIGHT EDGE WEAR</p>
+    </div>
+  </div>
+
+  <div class="maindiv6">
+    <div class="item11">
+      <img src="peninsula.png">
+      <p class="itemnumber">ITEM: 11</p>
+      <p class="bellowtext1">PENINSULA DAIRY MILK, CIRCA 1950S</p>
+      <p class="bellowtext2">1950S
+VERY GOOD, SLIGHT DISCOLORATION, CLEAN SURFACE</p>
+    </div>
+
+    <div class="item12">
+      <img src="Woodland.png">
+      <p class="itemnumber">ITEM: 12</p>
+      <p class="bellowtext1">HARTWIG DAIRY GRADE A RAW MILK, CIRCA 1930S</p>
+      <p class="bellowtext2">FAIR, NOTICEABLE WEAR, SOME STAINING</p>
+    </div>
+  </div>
+ 
+  <p class="madeby">MADE BY SEBA<span class="q">Q</span></p>
+  <a class="insta" href="https://www.instagram.com/sebaqg?igsh=MTRwMWdnZ2ZuN3hjMA%3D%3D&utm_source=qr">INSTA</a>
+  <a class="ebay" href="https://www.instagram.com/sebaqg?igsh=MTRwMWdnZ2ZuN3hjMA%3D%3D&utm_source=qr">EBAY</a>
+  <a class="facebook" href="https://www.instagram.com/sebaqg?igsh=MTRwMWdnZ2ZuN3hjMA%3D%3D&utm_source=qr">FACEBOOK</a>
+  <a class="email" href="https://www.instagram.com/sebaqg?igsh=MTRwMWdnZ2ZuN3hjMA%3D%3D&utm_source=qr">EMAIL</a>
+  <div class="finalfinalfinaltext"> 
+  <p class="finaltexthome">DAILY DIARY</p>
+  <p class="t2025">&#169 2026</p>
+  </div>
+</body>
+</html>
